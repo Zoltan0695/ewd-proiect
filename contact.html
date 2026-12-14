@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact - Atelierul de Robotica NR. 5</title>
+</head>
+<body>
+
+  <h1>Contact</h1>
+
+  <nav>
+    <ul>
+      <li><a href="index.html">Acasa</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <hr>
+
+  <h2>Date de contact</h2>
+
+  <p>
+    Pentru intrebari despre inscriere sau despre programul atelierului, ne puteti
+    scrie folosind formularul de mai jos.
+  </p>
+
+  <ul>
+    <li>E-mail: atelier.robotica@exemplu.ro</li>
+    <li>Telefon: 0232 000 000</li>
+    <li>Adresa: Liceul Teoretic "Mihai Eminescu", sala 204</li>
+  </ul>
+
+  <h2>Formular de contact</h2>
+
+  <p>
+    <em>Formularul este demonstrativ si nu trimite date catre un server.</em>
+  </p>
+
+  <form action="#" method="post">
+    <p>
+      <label for="nume">Nume si prenume:</label><br>
+      <input type="text" id="nume" name="nume" placeholder="Ex: Popescu Andrei">
+    </p>
+
+    <p>
+      <label for="email">Adresa de e-mail:</label><br>
+      <input type="email" id="email" name="email" placeholder="Ex: andrei@exemplu.ro">
+    </p>
+
+    <p>
+      <label for="subiect">Subiect:</label><br>
+      <input type="text" id="subiect" name="subiect">
+    </p>
+
+    <p>
+      <label for="mesaj">Mesaj:</label><br>
+      <textarea id="mesaj" name="mesaj" rows="6" cols="40"></textarea>
+    </p>
+
+    <p>
+      <label for="tip">Tip de solicitare:</label><br>
+      <select id="tip" name="tip">
+        <option value="inscriere">Inscriere la atelier</option>
+        <option value="intrebare">Intrebare despre program</option>
+        <option value="alte">Altele</option>
+      </select>
+    </p>
+
+    <p>
+      <input type="checkbox" id="acord" name="acord">
+      <label for="acord">Sunt de acord sa fiu contactat pe e-mail.</label>
+    </p>
+
+    <p>
+      <button type="submit">Trimite</button>
+      <button type="reset">Goleste</button>
+    </p>
+  </form>
+
+  <hr>
+
+  <p><a href="index.html">Inapoi la pagina principala</a></p>
+
+</body>
+</html>
